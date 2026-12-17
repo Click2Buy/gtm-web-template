@@ -23,15 +23,15 @@ Before starting, ensure that:
 
 ---
 
-## 📥 1. Import the Template
+## 📥 1. Add the Template from the Gallery
 
-1. Download the `template.tpl` file sent as attachment, or from this repository.
-2. Open your **Google Tag Manager** web container.
-3. In the left sidebar, click on **Templates**.
-4. In the **Tag Templates** section, click **New**.
-5. Click the **three dots (⋮)** in the top right corner and select **Import**.
-6. Select the `template.tpl` file you just downloaded.
-7. Click **Save** and close the template editor.
+1. Open your **Google Tag Manager** web container.
+2. In the left sidebar, click on **Templates**.
+3. In the **Tag Templates** section, click **Search Gallery**.
+4. Search for `Click2Buy` and select **Click2Buy tag for retailers**.
+5. Click **Add to workspace**, review the permissions, then click **Add**.
+
+GTM will notify you when a new version of the template is available.
 
 ---
 
@@ -110,11 +110,11 @@ Content-Security-Policy: script-src 'self' *.clic2buy.com; frame-src 'self' *.cl
 
 ## 🔄 Upgrading from version 1.0.0
 
-If you already installed the Click2Buy tag (a single tag fired on the purchase event):
-1. Import the new `template.tpl` in your existing template (**Templates → Click2Buy tag for retailers → ⋮ → Import**) and save it.
-2. Open your existing tag, check that **Tag type** is set to **Conversion**, and rename it `Click2Buy — Conversion`.
-3. Create the **Click2Buy — Page view** tag ([section 2](#️-2-create-the-click2buy--page-view-tag)).
-4. On the **Click2Buy — Conversion** tag, set up the consent settings ([section 3](#-3-create-the-click2buy--conversion-tag), step 6).
+If you already installed the Click2Buy tag (a single tag fired on the purchase event) by importing the `template.tpl` file, replace it with the gallery template. Your live site does not change until you publish (section 6).
+1. Open your existing tag and note its **Click2Buy Retailer Key**, its **Data Source** and its trigger.
+2. Delete this tag, then delete the **Click2Buy tag for retailers** template in **Templates**.
+3. Add the template from the gallery (section 1).
+4. Create the **Click2Buy — Page view** tag ([section 2](#️-2-create-the-click2buy--page-view-tag)) and the **Click2Buy — Conversion** tag ([section 3](#-3-create-the-click2buy--conversion-tag)), with the values and the trigger you noted.
 
 ---
 

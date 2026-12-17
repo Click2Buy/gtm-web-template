@@ -22,15 +22,15 @@ Avant de commencer, assurez-vous que :
 
 ---
 
-## 📥 1. Importer le modèle (Template)
+## 📥 1. Ajouter le modèle depuis la galerie
 
-1. Téléchargez le fichier `template.tpl` fourni en pièce-jointe, ou bien depuis ce dépôt GitHub.
-2. Ouvrez votre conteneur **Google Tag Manager** (Web).
-3. Dans la barre latérale gauche, cliquez sur **Modèles**.
-4. Dans la section **Modèles de balises**, cliquez sur **Nouveau**.
-5. Cliquez sur les **trois points (⋮)** en haut à droite et sélectionnez **Importer**.
-6. Sélectionnez le fichier `template.tpl` que vous venez de télécharger.
-7. Cliquez sur **Enregistrer** et fermez l'éditeur de modèle.
+1. Ouvrez votre conteneur **Google Tag Manager** (Web).
+2. Dans la barre latérale gauche, cliquez sur **Modèles**.
+3. Dans la section **Modèles de balises**, cliquez sur **Rechercher dans la galerie**.
+4. Cherchez `Click2Buy` et sélectionnez **Click2Buy tag for retailers**.
+5. Cliquez sur **Ajouter à l'espace de travail**, vérifiez les autorisations, puis cliquez sur **Ajouter**.
+
+GTM vous préviendra lorsqu'une nouvelle version du modèle sera disponible.
 
 ---
 
@@ -109,11 +109,11 @@ Content-Security-Policy: script-src 'self' *.clic2buy.com; frame-src 'self' *.cl
 
 ## 🔄 Mise à jour depuis la version 1.0.0
 
-Si vous avez déjà installé la balise Click2Buy (une seule balise déclenchée sur l'événement d'achat) :
-1. Importez le nouveau `template.tpl` dans votre modèle existant (**Modèles → Click2Buy tag for retailers → ⋮ → Importer**) et enregistrez-le.
-2. Ouvrez votre balise existante, vérifiez que **Tag type** est sur **Conversion**, et renommez-la `Click2Buy — Conversion`.
-3. Créez la balise **Click2Buy — Page vue** ([section 2](#️-2-créer-la-balise--click2buy--page-vue-)).
-4. Sur la balise **Click2Buy — Conversion**, configurez le consentement ([section 3](#-3-créer-la-balise--click2buy--conversion-), étape 6).
+Si vous avez déjà installé la balise Click2Buy (une seule balise déclenchée sur l'événement d'achat) en important le fichier `template.tpl`, remplacez-la par le modèle de la galerie. Votre site en production ne change pas tant que vous n'avez pas publié (section 6).
+1. Ouvrez votre balise existante et notez sa **Clé Retailer Click2Buy**, sa **Data Source** et son déclencheur.
+2. Supprimez cette balise, puis supprimez le modèle **Click2Buy tag for retailers** dans **Modèles**.
+3. Ajoutez le modèle depuis la galerie (section 1).
+4. Créez la balise **Click2Buy — Page vue** ([section 2](#️-2-créer-la-balise--click2buy--page-vue-)) et la balise **Click2Buy — Conversion** ([section 3](#-3-créer-la-balise--click2buy--conversion-)), avec les valeurs et le déclencheur que vous avez notés.
 
 ---
 
